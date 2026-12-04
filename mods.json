@@ -14,5 +14,13 @@
     "file": "files/maps/DinDix_Map_V1.scs",
     "path": "files/maps/DinDix_Map_V1.scs",
     "size": "14.5 MB"
+  },
+  {
+    "category": "maps",
+    "name": "Peru Death Map Mod",
+    "description": "Subscribe SilentSivaXP",
+    "file": "files/maps/peru_death_road.scs",
+    "path": "files/maps/peru_death_road.scs",
+    "size": "4.5 MB"
   }
 ]
