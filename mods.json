@@ -30,5 +30,13 @@
     "file": "files/maps/DinDix_V2_beta.scs",
     "path": "files/maps/DinDix_V2_beta.scs",
     "size": "10.9 MB"
+  },
+  {
+    "category": "accessories",
+    "name": "TN Air Horn",
+    "description": "Subscribe SilentSivaXP",
+    "file": "files/accessories/TN-Bus-AirHorn.scs",
+    "path": "files/accessories/TN-Bus-AirHorn.scs",
+    "size": "3.2 MB"
   }
 ]
