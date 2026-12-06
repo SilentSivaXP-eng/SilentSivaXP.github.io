@@ -46,5 +46,13 @@
     "file": "files/vehicles/ZEDASTRA_SKIN_PACK.scs",
     "path": "files/vehicles/ZEDASTRA_SKIN_PACK.scs",
     "size": "10.8 MB"
+  },
+  {
+    "category": "accessories",
+    "name": "Remove Default+DLC Traffic Mod",
+    "description": "Subscribe SilentSivaXP",
+    "file": "files/accessories/Remove-Base-DLC-Traffic-JK-HARAN.scs",
+    "path": "files/accessories/Remove-Base-DLC-Traffic-JK-HARAN.scs",
+    "size": "48 KB"
   }
 ]
